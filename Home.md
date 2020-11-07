@@ -15,3 +15,8 @@ Add the service account secret for firebase
 heroku config:set -a app-name FIREBASE_SERVICE_ACCOUNT_JSON_ENCODED=$(cat ~/serviceaccount.json | base64)
 ```
 
+Seed the database with the first user
+
+```bash
+heroku run -a app-anme /bin/trober task db:seed
+```
