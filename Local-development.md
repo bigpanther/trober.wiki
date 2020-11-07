@@ -1,0 +1,19 @@
+This project needs a postgres instance and the buffalo cli installed.
+
+Run the database server using docker
+
+```bash
+docker run --name trober-postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -d postgres
+```
+
+Once the pg service is running, create new databases
+
+```bash
+buffalo pop create -a
+```
+
+To run the application:
+
+```bash
+buffalo dev
+```
