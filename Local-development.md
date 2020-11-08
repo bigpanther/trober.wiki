@@ -15,5 +15,6 @@ buffalo pop create -a
 To run the application:
 
 ```bash
+buffalo pop migrate
 buffalo dev
 ```
