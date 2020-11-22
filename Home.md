@@ -18,5 +18,13 @@ heroku config:set -a app-name FIREBASE_SERVICE_ACCOUNT_JSON_ENCODED=$(cat ~/serv
 Seed the database with the first user
 
 ```bash
-heroku run -a app-anme /bin/trober task db:seed
+heroku run -a app-name /bin/trober task db:seed
+```
+
+
+## Troubleshooting
+
+```bash
+heroku run -a app-name /bin/trober migrate down
+heroku run -a app-name /bin/trober migrate up
 ```
