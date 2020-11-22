@@ -28,3 +28,8 @@ heroku run -a app-name /bin/trober task db:seed
 heroku run -a app-name /bin/trober migrate down
 heroku run -a app-name /bin/trober migrate up
 ```
+
+## Database connectivity
+
+1. Install https://postgresapp.com/
+1. heroku pg:psql --app app-name
