@@ -18,3 +18,9 @@ To run the application:
 buffalo pop migrate
 buffalo dev
 ```
+
+## Profiling
+
+```bash
+go test -cpuprofile cpu.prof -memprofile mem.prof ./actions
+```
