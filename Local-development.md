@@ -24,3 +24,12 @@ buffalo dev
 ```bash
 go test -cpuprofile cpu.prof -memprofile mem.prof ./actions
 ```
+
+## Mocking
+
+Install mockgen
+
+```bash
+go get github.com/golang/mock/mockgen@v1.5.0
+```
+
